@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:EC4899,100:06B6D4&height=230&section=header&text=Rafael%20Mendes&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20de%20Software%20%E2%80%A2%20React%20%26%20Angular%20%E2%80%A2%20Node.js&descSize=19&descAlignY=58&animation=twinkling" alt="Rafael Mendes - Desenvolvedor de Software" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:EC4899,100:06B6D4&height=230&section=header&text=Rafael%20Mendes&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20de%20Software%20%E2%80%A2%20React%20%E2%80%A2%20Angular%20%E2%80%A2%20Node.js&descSize=19&descAlignY=58&animation=twinkling" alt="Rafael Mendes - Desenvolvedor de Software" width="100%"/>
 
 <a href="https://github.com/R4faelMendes">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=EC4899&center=true&vCenter=true&width=760&height=55&lines=%3E+T%C3%A9cnico+em+Desenvolvimento+de+Sistemas+%E2%9C%94;%3E+Engenharia+de+Software+a+partir+de+2027;%3E+React+%2B+Angular+%2B+TypeScript+%2B+Node.js;%3E+Integra%C3%A7%C3%A3o+com+APIs+REST+e+automa%C3%A7%C3%A3o+com+IA;%3E+Em+busca+do+primeiro+est%C3%A1gio+%F0%9F%9A%80" alt="Digitando..." />
