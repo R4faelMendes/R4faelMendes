@@ -190,7 +190,7 @@ Protótipo de **radar de demanda para pequenos negócios**, que organiza coment�
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/R4faelMendes/R4faelMendes/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/R4faelMendes/R4faelMendes/output/snake-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/R4faelMendes/R4faelMendes/output/snake.svg">
   <img alt="Cobrinha animada comendo os commits" src="https://raw.githubusercontent.com/R4faelMendes/R4faelMendes/output/snake-dark.svg" width="100%">
 </picture>
 
