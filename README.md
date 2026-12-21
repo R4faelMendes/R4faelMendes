@@ -177,9 +177,11 @@ Protótipo de **radar de demanda para pequenos negócios**, que organiza coment�
 
 <img src="https://streak-stats.demolab.com?user=R4faelMendes&background=0D1117&ring=EC4899&fire=F59E0B&currStreakLabel=06B6D4&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&stroke=7C3AED&border=7C3AED" alt="Sequência de commits"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=R4faelMendes&bg_color=0D1117&color=EC4899&line=7C3AED&point=06B6D4&area=true&area_color=7C3AED&hide_border=true&title_color=EC4899" alt="Gráfico de atividade" width="100%"/>
+<img src="https://ghchart.rshah.org/7C3AED/R4faelMendes" alt="Mapa de contribuições do GitHub" width="100%"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=R4faelMendes&theme=radical&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Troféus do GitHub"/>
+<img src="https://img.shields.io/badge/SENAI-T%C3%A9cnico%20conclu%C3%ADdo%202026-7C3AED?style=for-the-badge&logo=academia&logoColor=white" alt="Técnico concluído"/>
+<img src="https://img.shields.io/badge/SESI-Ensino%20m%C3%A9dio%20conclu%C3%ADdo-EC4899?style=for-the-badge&logo=bookstack&logoColor=white" alt="Ensino médio concluído"/>
+<img src="https://img.shields.io/badge/Engenharia%20de%20Software-In%C3%ADcio%202027-06B6D4?style=for-the-badge&logo=codeforces&logoColor=white" alt="Engenharia de Software em 2027"/>
 
 </div>
 
