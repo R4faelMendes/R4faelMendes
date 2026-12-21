@@ -177,7 +177,6 @@ Protótipo de **radar de demanda para pequenos negócios**, que organiza coment�
 
 <img src="https://streak-stats.demolab.com?user=R4faelMendes&background=0D1117&ring=EC4899&fire=F59E0B&currStreakLabel=06B6D4&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&stroke=7C3AED&border=7C3AED" alt="Sequência de commits"/>
 
-<img src="https://ghchart.rshah.org/7C3AED/R4faelMendes" alt="Mapa de contribuições do GitHub" width="100%"/>
 
 <img src="https://img.shields.io/badge/SENAI-T%C3%A9cnico%20conclu%C3%ADdo%202026-7C3AED?style=for-the-badge&logo=academia&logoColor=white" alt="Técnico concluído"/>
 <img src="https://img.shields.io/badge/SESI-Ensino%20m%C3%A9dio%20conclu%C3%ADdo-EC4899?style=for-the-badge&logo=bookstack&logoColor=white" alt="Ensino médio concluído"/>
@@ -189,7 +188,11 @@ Protótipo de **radar de demanda para pequenos negócios**, que organiza coment�
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/R4faelMendes/R4faelMendes/output/snake-neon.svg" alt="Cobrinha animada comendo os commits" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/R4faelMendes/R4faelMendes/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/R4faelMendes/R4faelMendes/output/snake-light.svg">
+  <img alt="Cobrinha animada comendo os commits" src="https://raw.githubusercontent.com/R4faelMendes/R4faelMendes/output/snake-dark.svg" width="100%">
+</picture>
 
 </div>
 
